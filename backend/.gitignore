@@ -1,0 +1,77 @@
+# =========================
+# Dependencies (Thư viện)
+# =========================
+node_modules/
+jspm_packages/
+.npm/
+.yarn/
+
+# =========================
+# Build Outputs (File biên dịch)
+# =========================
+dist/
+build/
+out/
+.next/
+.nuxt/
+public/build/
+
+# =========================
+# Logs (File log hệ thống)
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Environment Variables (Biến môi trường)
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# =========================
+# IDEs & Editors (Cấu hình Editor)
+# =========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =========================
+# OS Files (File hệ điều hành)
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =========================
+# Testing & Coverage
+# =========================
+coverage/
+.nyc_output/
+
+# =========================
+# Caches
+# =========================
+.eslintcache
+.stylelintcache
+.npm
+.yarn-integrity
